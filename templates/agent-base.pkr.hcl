@@ -153,6 +153,11 @@ build {
     script = "scripts/automationmodetool.expect"
   }
 
+  // Dock: only Finder, Google Chrome, and iTerm (defaults + killall Dock; no dockutil).
+  provisioner "shell" {
+    script = "scripts/configure-dock.sh"
+  }
+
   // Health checks
   provisioner "shell" {
     inline = [
